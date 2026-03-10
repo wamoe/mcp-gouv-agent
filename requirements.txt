@@ -1,0 +1,19 @@
+# ── Core agent orchestration ──────────────────────────────────────────────────
+langgraph>=0.3.5
+langchain-core>=0.3.0
+langchain-openai>=0.3.0
+
+# ── HTTP client for JSON-RPC calls ────────────────────────────────────────────
+requests>=2.32.3
+
+# ── Data processing (Polars preferred over Pandas) ────────────────────────────
+polars>=1.20.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+plotly>=6.0.0
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+streamlit>=1.42.0
+
+# ── Environment variables / secrets ───────────────────────────────────────────
+python-dotenv>=1.0.0
